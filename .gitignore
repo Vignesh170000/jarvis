@@ -1,0 +1,26 @@
+# Environment & Sensitive Keys
+.env
+
+# Virtual Environment
+.venv/
+env/
+venv/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Runtime Cache & Generated Media
+cache/
+*.mp3
+*.wav
+*.png
+*.log
+
+# Editor & OS settings
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
